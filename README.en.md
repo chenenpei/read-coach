@@ -80,7 +80,7 @@ You can compare the SHA-256 checksum of your download with the entry in `SHA256S
 
 - **macOS** — Open the disk image and drag Read Coach into Applications. Apple has not notarized this build. If macOS can’t verify the developer, check the download source and file integrity first. Only if you trust the app, follow [Apple’s instructions](https://support.apple.com/en-us/102445) for Open Anyway in System Settings → Privacy & Security. Stop if macOS reports damage or malware.
 - **Windows** — Extract the entire archive and double-click `Read Coach.exe`. The desktop app requires the Microsoft Edge WebView2 Runtime.
-- **Linux** — Extract the archive and run `./read-coach` from the extracted folder. The desktop app requires WebKitGTK 4.1 or 4.0. You can also run `./install.sh` to add Read Coach to your user’s application menu.
+- **Linux** — Extract the archive and run `./read-coach` from the extracted folder. The desktop app requires GTK 4.14 or later and WebKitGTK 6.0. These requirements supersede the incorrect dependency list in the v0.1.1 archive’s README. For browser mode, run `./read-coach --web`. You can also run `./install.sh` to add Read Coach to your user’s application menu.
 
 ## What leaves your computer?
 

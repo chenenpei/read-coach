@@ -87,7 +87,7 @@ Read Coach 是为喜欢独立思考的读者准备的。
 
 - **macOS**：打开磁盘映像，将 Read Coach 拖入「应用程序」文件夹。Read Coach 目前尚未通过 Apple 公证。如果系统提示无法验证开发者，请先核实下载来源和文件完整性。只有在确认应用可信后，才考虑按照 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。如果系统提示应用已损坏或含有恶意软件，请停止安装。
 - **Windows**：将压缩包完整解压后，双击 `Read Coach.exe`。使用桌面版需要安装 Microsoft Edge WebView2 运行时。
-- **Linux**：解压后，在解压目录中运行 `./read-coach`。使用桌面版需要安装 WebKitGTK 4.1 或 4.0。你还可以运行 `./install.sh`，将 Read Coach 添加到当前用户的应用菜单。
+- **Linux**：解压后，在解压目录中运行 `./read-coach`。桌面版需要 GTK 4.14 或更高版本和 WebKitGTK 6.0。v0.1.1 包内 README 的依赖说明有误，请以此处为准。如需使用浏览器模式，请运行 `./read-coach --web`。你还可以运行 `./install.sh`，将 Read Coach 添加到当前用户的应用菜单。
 
 ## 哪些数据会离开电脑？
 
