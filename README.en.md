@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="./README.md">简体中文</a> · <strong>English</strong>
+  <a href="https://read-coach-landing.pages.dev/en">Website</a> · <a href="./README.md">简体中文</a> · <strong>English</strong>
 </p>
 
 <p align="center">

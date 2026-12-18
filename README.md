@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+  <a href="https://read-coach-landing.pages.dev/">官网</a> · <strong>简体中文</strong> · <a href="./README.en.md">English</a>
 </p>
 
 <p align="center">
