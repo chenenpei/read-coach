@@ -2,6 +2,10 @@
   <a href="./README.md">简体中文</a> · <strong>English</strong>
 </p>
 
+<p align="center">
+  <img src="./docs/images/read-coach.png" alt="Read Coach" width="96" height="96" />
+</p>
+
 <h1 align="center">Read Coach</h1>
 
 **Read with AI. Think for yourself.**
