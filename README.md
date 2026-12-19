@@ -61,15 +61,13 @@ Read Coach 是为喜欢独立思考的读者准备的。
 - **导入书籍和文章**：你可以把 PDF、EPUB、Markdown 或 HTML 文件直接拖到书架上。也可以粘贴网页链接，把文章保存到电脑上，方便以后离线阅读。
 - **选择笔记保存位置**：精读结束后，Markdown 笔记默认保存在 `~/ReadCoach/`。你也可以把笔记直接保存到 Obsidian 笔记库中。
 - **把笔记发到 flomo**：发送前，你可以先预览和修改卡片，确认后再发送。
-- **继续使用你熟悉的 AI 助手**：Read Coach 会自动检测并连接你在电脑上已登录的 **Antigravity、Codex、OpenCode 或 Gemini CLI**。你无需在 Read Coach 里另填 API 密钥。使用额度和费用取决于你选择的 AI 服务。
+- **继续使用你熟悉的 AI 助手**：Read Coach 会自动检测电脑上已安装的 **Antigravity、Codex、OpenCode 或 Gemini CLI**。使用 Codex 或 OpenCode 时，Read Coach 会将阅读会话与日常会话分开保存。首次连接时，你可能需要重新登录。你无需在 Read Coach 里另填 API 密钥。使用额度和费用取决于你选择的 AI 服务。
 
 ---
 
 ## 下载与安装
 
-你可以在 [GitHub Releases](https://github.com/chenenpei/read-coach/releases) 查看发布记录。如果页面上还没有发布记录，说明安装包暂时还不能下载。
-
-版本发布后，展开该版本的 **Assets**，根据操作系统和处理器选择安装包。下表列出了各安装包的文件名结尾。
+打开 [GitHub Releases](https://github.com/chenenpei/read-coach/releases)，展开最新版本的 **Assets**，根据操作系统和处理器选择安装包。下表列出了各安装包的文件名结尾。
 
 | 系统 | Intel 或 AMD 64 位（x64） | ARM 64 位（arm64） |
 | --- | --- | --- |
@@ -87,7 +85,7 @@ Read Coach 是为喜欢独立思考的读者准备的。
 
 - **macOS**：打开磁盘映像，将 Read Coach 拖入「应用程序」文件夹。Read Coach 目前尚未通过 Apple 公证。如果系统提示无法验证开发者，请先核实下载来源和文件完整性。只有在确认应用可信后，才考虑按照 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。如果系统提示应用已损坏或含有恶意软件，请停止安装。
 - **Windows**：将压缩包完整解压后，双击 `Read Coach.exe`。使用桌面版需要安装 Microsoft Edge WebView2 运行时。
-- **Linux**：解压后，在解压目录中运行 `./read-coach`。桌面版需要 GTK 4.14 或更高版本和 WebKitGTK 6.0。v0.1.1 包内 README 的依赖说明有误，请以此处为准。如需使用浏览器模式，请运行 `./read-coach --web`。你还可以运行 `./install.sh`，将 Read Coach 添加到当前用户的应用菜单。
+- **Linux**：解压后，在解压目录中运行 `./read-coach`。桌面版需要 GTK 4.14 或更高版本和 WebKitGTK 6.0。如需使用浏览器模式，请运行 `./read-coach --web`。你还可以运行 `./install.sh`，将 Read Coach 添加到当前用户的应用菜单。
 
 ## 哪些数据会离开电脑？
 

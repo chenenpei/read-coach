@@ -60,13 +60,13 @@ They want to understand the author’s reasoning and know why they agree or have
 
 - **Supports common reading formats**: drop in PDF, EPUB, Markdown, local HTML, or save web links for offline reading.
 - **Plain Markdown notes**: completing a chapter saves a Markdown note (`~/ReadCoach/` by default, or directly inside your Obsidian vault); with flomo, you can preview and edit cards before confirming the send.
-- **Reuse local AI tools you already have**: automatically detects and connects to **Antigravity, Codex, OpenCode, and Gemini CLI** already signed in on your machine—no extra subscription or API key setup. Offline reading works without an assistant.
+- **Reuse local AI tools you already have**: Read Coach automatically detects **Antigravity, Codex, OpenCode, and Gemini CLI** installed on your computer. It saves your Codex and OpenCode reading sessions separately from your everyday sessions. You may need to sign in again the first time you connect either assistant. No extra subscription or API key setup is required. Offline reading works without an assistant.
 
 ---
 
 ## Download and installation
 
-Installers will appear on [GitHub Releases](https://github.com/chenenpei/read-coach/releases). If the page is empty, a public build isn’t available yet. Once a release appears, expand **Assets** and choose the file ending that matches your computer.
+Open [GitHub Releases](https://github.com/chenenpei/read-coach/releases), expand **Assets** under the latest release, and use the table below to choose the installer for your operating system and processor.
 
 | System | 64-bit Intel or AMD (x64) | 64-bit ARM (arm64) |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ You can compare the SHA-256 checksum of your download with the entry in `SHA256S
 
 - **macOS** — Open the disk image and drag Read Coach into Applications. Apple has not notarized this build. If macOS can’t verify the developer, check the download source and file integrity first. Only if you trust the app, follow [Apple’s instructions](https://support.apple.com/en-us/102445) for Open Anyway in System Settings → Privacy & Security. Stop if macOS reports damage or malware.
 - **Windows** — Extract the entire archive and double-click `Read Coach.exe`. The desktop app requires the Microsoft Edge WebView2 Runtime.
-- **Linux** — Extract the archive and run `./read-coach` from the extracted folder. The desktop app requires GTK 4.14 or later and WebKitGTK 6.0. These requirements supersede the incorrect dependency list in the v0.1.1 archive’s README. For browser mode, run `./read-coach --web`. You can also run `./install.sh` to add Read Coach to your user’s application menu.
+- **Linux** — Extract the archive and run `./read-coach` from the extracted folder. The desktop app requires GTK 4.14 or later and WebKitGTK 6.0. For browser mode, run `./read-coach --web`. You can also run `./install.sh` to add Read Coach to your user’s application menu.
 
 ## What leaves your computer?
 
