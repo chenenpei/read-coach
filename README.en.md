@@ -46,6 +46,17 @@ They want to understand the author’s reasoning and know why they agree or have
   <img src="./docs/images/en-US/chapter-coaching.png" alt="Read Coach Guided Chapter Coaching" width="100%" />
 </p>
 
+### Combine sections
+
+The station café traded two tables for a pickup counter. Would that work at the neighborhood café or the campus café?
+
+- Open the menu next to **Start coaching** and choose **Combine sections…**. You can choose sections from anywhere in the same book. Here, selecting sections 1, 3, and 5 lets you compare all three cafés with your coach.
+- Open any selected section to pick up the same discussion where you left off. When you finish, you get **one Markdown note** covering all the sections you chose.
+
+<p align="center">
+  <img src="./docs/images/en-US/combined-coaching.png" alt="Sections 1, 3, and 5 selected for a discussion of the station, neighborhood, and campus cafés" width="100%" />
+</p>
+
 ### Read foreign-language books and long articles comfortably
 
 - **Translate only when you ask**: foreign-language books stay in their original text by default; enable bilingual translation for the current chapter whenever you want.
@@ -59,7 +70,7 @@ They want to understand the author’s reasoning and know why they agree or have
 ### Keep your books and notes local
 
 - **Supports common reading formats**: drop in PDF, EPUB, Markdown, local HTML, or save web links for offline reading.
-- **Plain Markdown notes**: completing a chapter saves a Markdown note (`~/ReadCoach/` by default, or directly inside your Obsidian vault); with flomo, you can preview and edit cards before confirming the send.
+- **Plain Markdown notes**: finishing a coaching session saves one Markdown note in `~/ReadCoach/` by default or directly in your Obsidian vault. You can preview and edit cards before sending them to flomo.
 - **Reuse local AI tools you already have**: Read Coach automatically detects **Antigravity, Codex, OpenCode, and Gemini CLI** installed on your computer. It saves your Codex and OpenCode reading sessions separately from your everyday sessions. You may need to sign in again the first time you connect either assistant. No extra subscription or API key setup is required. Offline reading works without an assistant.
 
 ---
